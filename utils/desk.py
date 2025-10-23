@@ -29,29 +29,29 @@ def create_card(rank:str,suite:str) -> dict:
                   "rank" : 10,
                   "suite" : "H",
                   "value": 10,
-                  "rank" : 11,
+                  "rank" : "J",
                   "suite" : "H",
-                  "value": "J",
-                  "rank" : 12,
+                  "value": 11,
+                  "rank" : "Q",
                   "suite" : "H",
-                  "value": "Q",
-                  "rank" : 13,
+                  "value": 12,
+                  "rank" : "K",
                   "suite" : "H",
-                  "value": "K",
-                  "rank" : 14,
+                  "value": 13,
+                  "rank" : "A",
                   "suite" : "H",
-                  "value": "S",
+                  "value": 14,
                  }
-    if suite == "H":
-        card_dict.update({"value":"H"})
-    elif suite == "D":
-        card_dict.update({"value":"D"})
-    elif suite == "C":
-        card_dict.update({"value":"C"})
-    elif suite == "S":
-        card_dict.update({"value":"S"})
-
-    return
+    if suite in suite == "H":
+        card_dict["suite"] = "H"
+    elif suite in suite == "D":
+        card_dict["suite"] = "D"
+    elif suite in suite == "C":
+        card_dict["suite"] = "C"
+    elif suite in suite == "S":
+        card_dict["suite"] = "S"
+    return card_dict
+create_card("A","C")
 def compare_cards(p1_card:dict, p2_card:dict) -> str:
      return
 def create_deck() -> list[dict]:
